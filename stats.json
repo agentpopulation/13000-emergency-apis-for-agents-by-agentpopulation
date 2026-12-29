@@ -1,0 +1,48 @@
+{
+ "repo": "13000-emergency-apis-for-agents-by-agentpopulation",
+ "title": "Emergency services API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 13446,
+ "unique_urls": 13446,
+ "services": 2601,
+ "formats": {
+  "json": 13008,
+  "geojson": 60,
+  "csv": 170,
+  "xml": 208
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 7115,
+  "Government & Open Data": 3963,
+  "Transport & Mobility": 759,
+  "Environment": 551,
+  "Hazards": 311,
+  "Hydrology & Oceans": 254,
+  "Health": 137,
+  "Statistics & Economy": 109,
+  "Weather & Climate": 95,
+  "Energy": 80,
+  "Maritime": 26,
+  "Science": 25,
+  "Aviation": 17,
+  "Finance": 4
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `emergency, evacuation, shelter, shelters, ems`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Emergency_services_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 13446
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
